@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #009688;
+}
+
+.logo span {
+  color: #222;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.actions a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+.track {
+  color: #009688;
+}
+
+.login {
+  border: 1px solid #009688;
+  color: #009688;
+}
+
+.signup {
+  background: #009688;
+  color: #fff;
+}
+
+select {
+  border: none;
+  padding: 5px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 0;
+  background: #f9fdfd;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.hero-text .highlight {
+  color: #009688;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #009688;
+  color: #fff;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.hero-img img {
+  width: 400px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.stats h2 {
+  color: #009688;
+}
+
+/* Partners */
+.partners {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 60px auto;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.partners img {
+  max-height: 40px;
+  object-fit: contain;
+}
+
+/* Services */
+.services {
+  text-align: center;
+  margin: 60px auto;
+}
+
+.service-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.service {
+  width: 200px;
+  text-align: center;
+}
+
+.service img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #009688;
+  color: #fff;
+  margin-top: 50px;
+}
